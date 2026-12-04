@@ -22,7 +22,7 @@ direnv = "latest"
 # =================================================================================================
 "aqua:rhysd/actionlint" = "1"
 "shellcheck" = "0.11"
-"ubi:caarlos0/svu" = "latest"
+"github:caarlos0/svu" = "latest"
 
 [settings]
 # Hold back freshly published tool releases (supply-chain protection).
